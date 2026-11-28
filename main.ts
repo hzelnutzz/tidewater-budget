@@ -1,4 +1,4 @@
-// Entrypoint for makefun frontend dossier builder
+// makefun entrypoint: package site artifacts + dossier
 import { cpSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { buildDossier } from './vendor/makefun-frontend.ts';
